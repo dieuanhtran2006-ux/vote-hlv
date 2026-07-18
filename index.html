@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 Bình Chọn HLV Taekwondo 2026 🌟</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+<style>
+    :root {
+        /* Màu nền tổng thể - Vàng nhạt thân thiện */
+        --bg-main: #fdfbf7;
+        
+        /* Base Clay */
+        --clay-bg: #e0e5ec;
+        --clay-light: #ffffff;
+        --clay-dark: #a3b1c6;
+    }
+    
+    body {
+        font-family: 'Nunito', sans-serif;
+        background-color: var(--bg-main); 
+        overflow-x: hidden;
+    }
+    
+    /* === BỘ BẢNG MÀU CLAYMORPHISM ĐA SẮC === */
+    .clay-base {
+        border-radius: 2rem;
+        border: none;
+    }
+    
+    /* Xanh dương */
+    .clay-blue {
+        background: #e0f2fe;
+        box-shadow: 10px 10px 20px #bae6fd, -10px -10px 20px #ffffff, inset 3px 3px 6px rgba(255,255,255,0.8), inset -3px -3px 6px rgba(0,0,0,0.05);
+    }
+    
+    /* Hồng nhạt */
+    .clay-pink {
+        background: #fce7f3;
+        box-shadow: 10px 10px 20px #fbcfe8, -10px -10px 20px #ffffff, inset 3px 3px 6px rgba(255,255,255,0.8), inset -3px -3px 6px rgba(0,0,0,0.04);
+    }
+    
+    /* Xanh ngọc (Mint) */
+    .clay-green {
+        background: #d1fae5;
+        box-shadow: 10px 10px 20px #a7f3d0, -10px -10px 20px #ffffff, inset 3px 3px 6px rgba(255,255,255,0.8), inset -3px -3px 6px rgba(0,0,0,0.04);
+    }
+    
+    /* Vàng chanh */
+    .clay-yellow {
+        background: #fef3c7;
+        box-shadow: 10px 10px 20px #fde68a, -10px -10px 20px #ffffff, inset 3px 3px 6px rgba(255,255,255,0.8), inset -3px -3px 6px rgba(0,0,0,0.04);
+    }
+
+    /* Tím nhạt */
+    .clay-purple {
+        background: #f3e8ff;
+        box-shadow: 10px 10px 20px #e9d5ff, -10px -10px 20px #ffffff, inset 3px 3px 6px rgba(255,255,255,0.8), inset -3px -3px 6px rgba(0,0,0,0.04);
+    }
+
+    /* Thẻ mặc định (Trắng xám) cho các khung lớn */
+    .clay-card-main {
+        background: #f8fafc;
+        border-radius: 2rem;
+        box-shadow: 12px 12px 24px #cbd5e1, -12px -12px 24px #ffffff, inset 2px 2px 5px rgba(255,255,255,0.5), inset -3px -3px 5px rgba(0,0,0,0.03);
+    }
+    
+    .clay-btn {
+        border-radius: 1.5rem;
+        box-shadow: 6px 6px 12px #94a3b8, -6px -6px 12px #ffffff, inset 2px 2px 5px rgba(255,255,255,0.4);
+        transition: all 0.2s ease;
+        border: none;
+    }
+    
+    .clay-btn:active {
+        box-shadow: inset 6px 6px 12px rgba(0,0,0,0.1), inset -6px -6px 12px rgba(255,255,255,0.5);
+        transform: scale(0.95);
+    }
+    
+    .clay-input {
+        background: #e2e8f0; 
+        border-radius: 1rem;
+        box-shadow: inset 4px 4px 8px #cbd5e1, inset -4px -4px 8px #f8fafc;
+        border: none;
+        outline: none;
+        transition: all 0.3s ease;
+    }
+    
+    .clay-input:focus {
+        background: #f1f5f9;
+        box-shadow: inset 6px 6px 10px #cbd5e1, inset -6px -6px 10px #ffffff;
+    }
+
+    /* Swiper Tùy chỉnh */
+    .swiper-slide { opacity: 0.5; z-index: 10; transition: opacity 0.3s; }
+    .swiper-slide-active { opacity: 1 !important; z-index: 50; }
+    .swiper-pagination-bullet-active { background: #ec4899 !important; width: 24px !important; border-radius: 8px !important; }
+    
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: var(--bg-main); }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+    
+    .swiper { padding-top: 30px !important; padding-bottom: 60px !important; }
+    
+    /* Animation cho Blobs và Mascot */
+    @keyframes floating {
+        0% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-15px) rotate(3deg); }
+        100% { transform: translateY(0px) rotate(0deg); }
+    }
+    .animate-float { animation: floating 4s ease-in-out infinite; }
+    
+    @keyframes blob-bounce {
+        0%, 100% { transform: translateY(0) scale(1); }
+        50% { transform: translateY(-20px) scale(1.05); }
+    }
+    .animate-blob { animation: blob-bounce 7s infinite ease-in-out; }
+    .animation-delay-2000 { animation-delay: 2s; }
+    .animation-delay-4000 { animation-delay: 4s; }
+</style>
+</head>
+<body class="min-h-screen flex flex-col items-center p-4 md:p-8 relative">
+    
+    <!-- BACKGROUND BLOB ĐA SẮC -->
+    <div class="fixed inset-0 pointer-events-none z-[-1] overflow-hidden opacity-60">
+        <div class="absolute top-[5%] left-[5%] w-72 h-72 bg-pink-300 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-blob"></div>
+        <div class="absolute top-[15%] right-[10%] w-80 h-80 bg-yellow-300 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-blob animation-delay-2000"></div>
+        <div class="absolute bottom-[5%] left-[20%] w-96 h-96 bg-emerald-300 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-blob animation-delay-4000"></div>
+        <div class="absolute bottom-[20%] right-[5%] w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-blob"></div>
+    </div>
+    
+    <!-- KHU VỰC MASCOT BAY LƠ LỬNG TỰ DO (STICKER VIBE) -->
+     <!-- KHU VỰC MASCOT NỔI BẬT GÓC DƯỚI (LUÔN HIỂN THỊ TRÊN CÙNG) -->
+<div class="fixed inset-0 pointer-events-none z-[100] overflow-hidden">
+    
+    <!-- Mascot 1: Góc dưới cùng bên trái (Thủ thế) -->
+    <div class="absolute bottom-4 left-4 md:bottom-10 md:left-10 w-24 h-24 md:w-36 md:h-36 clay-base clay-green p-2 animate-float border-2 border-white/50 drop-shadow-2xl" style="animation-delay: 0.2s;">
+        <img src=".//image/kids1.jpg" alt="Block Pose" class="w-full h-full object-cover rounded-xl mix-blend-multiply" onerror="this.src='https://placehold.co/200/d1fae5/10b981?text=Đỡ'">
+        <div class="absolute -top-3 -right-2 bg-violet-500 text-white text-[10px] md:text-sm font-black px-3 py-1 rounded-full shadow-lg rotate-12 border-2 border-white">Đỡ nè! 🛡️</div>
+    </div>
+
+    <!-- Mascot 2: Góc dưới cùng bên phải (Ảnh đấm vỡ gỗ gốc của bạn) -->
+    <div class="absolute bottom-4 right-4 md:bottom-10 md:right-10 w-28 h-28 md:w-40 md:h-40 clay-base clay-yellow p-3 animate-float border-4 border-white/60 drop-shadow-2xl" style="animation-delay: 1.5s;">
+        <img src="./image/kids2.jpg" alt="Break Board" class="w-full h-full object-cover rounded-[1.2rem] mix-blend-multiply">
+        <div class="absolute -top-4 -left-4 bg-pink-500 text-white text-[10px] md:text-sm font-black px-3 py-1 rounded-full shadow-lg -rotate-12 border-2 border-white">Yaaa! 💥</div>
+    </div>
+
+</div>
+    <!-- HEADER: LOGO & TÊN TRUNG TÂM -->
+    <div class="w-full max-w-[1400px] mx-auto flex items-center justify-start gap-4 mb-6 md:mb-10 z-20 relative">
+        <img src="./image/logo.png" alt="Logo Taekwondo Kids" class="h-16 md:h-24 w-auto object-contain">
+        <div class="font-black text-slate-700 uppercase text-sm md:text-xl leading-tight">
+            Trung tâm võ thuật<br/>
+            Taekwondo Kids Việt Nam
+        </div>
+    </div>
+
+    <!-- KHUNG BAO BỌC CHIA 2 CỘT -->
+    <div class="w-full max-w-[1400px] mx-auto flex flex-col-reverse xl:flex-row gap-10 items-center xl:items-start justify-center relative z-10">
+        
+        <!-- CỘT TRÁI -->
+        <div class="flex flex-col items-center w-full xl:w-[65%] overflow-hidden">
+            
+          <!-- HEADER TIÊU ĐỀ CHÍNH -->
+<header class="text-center mb-10 w-full max-w-5xl flex flex-col items-center justify-center gap-4 relative z-20 mt-4 md:mt-8">
+    <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-violet-500 tracking-wide uppercase mb-2 drop-shadow-sm">
+        Bình Chọn HLV 2026
+    </h1>
+    <p class="text-slate-600 font-bold text-base md:text-lg px-8 py-3 clay-base clay-blue text-center shadow-sm max-w-md">
+         ✨ Nhấn vào thẻ HLV để bình chọn nhé! ✨
+    </p>
+</header>
+            
+            <!-- BẢNG XẾP HẠNG ĐỘNG -->
+            <section class="w-full max-w-3xl clay-card-main p-6 mb-10">
+                <h2 class="text-2xl font-black text-rose-400 mb-6 text-center">🏆 Bảng Xếp Hạng 🏆</h2>
+                <div class="space-y-4" id="leaderboard-list">
+                    <div class="text-center font-bold text-slate-500">Đang tải dữ liệu...</div>
+                </div>
+            </section>
+            
+            <!-- SLIDE THẺ HLV -->
+            <main class="w-full max-w-6xl pb-6">
+                <div class="swiper mySwiper !overflow-visible">
+                    <div class="swiper-wrapper" id="slider-container">
+                        <!-- Javascript sẽ render vào đây -->
+                    </div>
+                    <div class="swiper-pagination !-bottom-8"></div>
+                </div>
+            </main>
+
+            <!-- MÃ QR TRÊN PC -->
+            <div class="hidden md:flex flex-col items-center justify-center mt-16 mb-8 w-full">
+                <div class="clay-base clay-green p-6 flex flex-col items-center">
+                    <img id="general-qr" src="" alt="QR Code" class="w-40 h-40 object-contain rounded-2xl shadow-sm mix-blend-multiply">
+                    <span class="mt-4 text-sm font-black text-emerald-700 uppercase tracking-wider text-center">Quét để bình chọn<br>trên điện thoại</span>
+                </div>
+            </div>
+
+        </div> 
+        
+        <!-- CỘT PHẢI PROFILE (STICKY) -->
+        <div id="desktop-profile" class="flex xl:sticky xl:top-8 clay-card-main p-8 flex-col items-center w-full xl:w-[35%] max-w-[420px] mb-6 xl:mb-0 relative border-4 border-white">
+            <h3 class="text-xl font-black text-slate-400 mb-6 uppercase tracking-widest w-full text-center">Hồ sơ Chi tiết</h3>
+            
+            <div class="w-40 h-40 rounded-full overflow-hidden p-2 clay-input mb-6 shrink-0 bg-white">
+                <img id="desktop-profile-img" src="" alt="Avatar" class="w-full h-full object-cover rounded-full shadow-inner">
+            </div>
+            
+            <h2 id="desktop-profile-name" class="text-2xl font-black text-violet-600 text-center uppercase mb-3">Đang tải...</h2>
+            
+            <div class="w-full clay-input p-4 my-2 text-center text-slate-600 font-bold italic text-sm">
+                <span id="desktop-profile-quote"></span>
+            </div>
+            
+            <div class="w-full mt-4 mb-6" id="desktop-profile-details">
+                <!-- Data -->
+            </div>
+            
+            <button onclick="openModal(currentActiveRealIndex)" class="w-full py-4 bg-gradient-to-r from-pink-400 to-rose-400 text-white font-black text-lg clay-btn uppercase tracking-wide">
+                Bình chọn ngay! 🚀
+            </button>
+        </div>
+    </div>
+    
+    <!-- POP-UP BÌNH CHỌN (MODAL) -->
+    <div id="detail-modal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-md z-[9999] flex items-center justify-center p-4 hidden">
+        <div class="clay-card-main p-6 md:p-8 w-full max-w-2xl max-h-[95vh] overflow-y-auto relative scrollbar-style">
+            
+            <button onclick="closeModal()" class="absolute top-6 right-6 bg-rose-400 text-white font-black w-12 h-12 rounded-full clay-btn flex items-center justify-center z-10 text-xl">✕</button>
+            
+            <div class="flex flex-col items-center mb-8 pt-4">
+                <div class="w-28 h-28 rounded-full p-1.5 clay-input bg-white mb-4">
+                    <img id="modal-img" src="" class="w-full h-full object-cover rounded-full" alt="HLV">
+                </div>
+                <h3 id="modal-name" class="text-2xl font-black text-violet-600 text-center uppercase mb-2"></h3>
+                <p id="modal-quote" class="text-sm font-bold text-slate-500 italic text-center px-4"></p>
+            </div>
+            
+            <!-- FORM NHẬP -->
+            <div class="w-full">
+                <p class="text-xs text-emerald-600 font-bold mb-6 text-center">
+                    💡 Hãy chia sẻ cảm nghĩ của bạn để giúp các HLV tốt hơn mỗi ngày nhé!
+                </p>
+                
+                <div class="mb-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <input type="text" id="form-name" placeholder="Tên của bé *" class="w-full px-4 py-3 clay-input font-bold text-slate-700 text-sm">
+                        <input type="text" id="form-class" placeholder="Lớp Taekwondo *" class="w-full px-4 py-3 clay-input font-bold text-slate-700 text-sm">
+                        <input type="email" id="form-email" placeholder="Email phụ huynh *" class="w-full px-4 py-3 clay-input font-bold text-slate-700 text-sm">
+                        <input type="tel" id="form-phone" placeholder="Số điện thoại *" class="w-full px-4 py-3 clay-input font-bold text-slate-700 text-sm">
+                    </div>
+                </div>
+
+                <div class="mb-8 clay-base clay-blue p-5">
+                    <h4 class="font-black text-slate-600 uppercase tracking-widest mb-4 text-sm text-center">Chấm điểm (1-5)</h4>
+                    <div class="flex flex-col gap-3" id="rating-container">
+                        <script>
+                            const criteria = ['Kiến thức chuyên môn', 'Kỹ năng truyền đạt', 'Sự nhiệt huyết', 'Sự quan tâm', 'Hiệu quả'];
+                            criteria.forEach((crit, idx) => {
+                                document.write(`
+                                <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 p-2 bg-white/40 rounded-xl">
+                                    <label class="text-sm font-bold text-slate-700 md:w-3/5">⭐ ${crit}</label>
+                                    <div class="flex justify-between md:justify-end gap-3 md:gap-4 font-bold text-sm w-full md:w-2/5 text-slate-600">
+                                        <label class="cursor-pointer"><input type="radio" name="q${idx+1}" value="1" class="accent-pink-500 w-4 h-4"> 1</label>
+                                        <label class="cursor-pointer"><input type="radio" name="q${idx+1}" value="2" class="accent-pink-500 w-4 h-4"> 2</label>
+                                        <label class="cursor-pointer"><input type="radio" name="q${idx+1}" value="3" class="accent-pink-500 w-4 h-4" checked> 3</label>
+                                        <label class="cursor-pointer"><input type="radio" name="q${idx+1}" value="4" class="accent-pink-500 w-4 h-4"> 4</label>
+                                        <label class="cursor-pointer"><input type="radio" name="q${idx+1}" value="5" class="accent-pink-500 w-4 h-4"> 5</label>
+                                    </div>
+                                </div>
+                                `);
+                            });
+                        </script>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <textarea id="form-memories" rows="2" class="w-full px-4 py-3 clay-input font-bold text-slate-700 text-sm mb-4" placeholder="Kỷ niệm vui nhất của bé với thầy/cô..."></textarea>
+                    <textarea id="form-suggestions" rows="2" class="w-full px-4 py-3 clay-input font-bold text-slate-700 text-sm" placeholder="Phụ huynh có góp ý thêm gì không ạ?"></textarea>
+                </div>
+                
+                <button onclick="submitSurvey()" id="submit-btn" class="w-full py-4 bg-emerald-400 text-white font-black text-lg clay-btn uppercase tracking-wide">
+                    GỬI ĐÁNH GIÁ 🚀
+                </button>
+                <p id="vote-status" class="text-sm font-black text-center mt-6 hidden"></p>
+            </div>
+            
+        </div>
+    </div>
+    
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    
+    <script>
+        const API_URL = "https://script.google.com/macros/s/AKfycby_ThhoH_lUx-F7cGbgMJECU-mhmV8emVbj9Pp2rK9bujX23XsJrzR52fvE1f1ZhQQ1/exec";
+        
+        const coachesData = [
+            { name: "HLV Nguyễn Thành Đạt", image: "./image/dat.jpg", quote: "Huấn luyện bạn thành nhà vô địch!", profile: ["🥋 Tứ đẳng huyền đai", "🏆 Kiện tướng Quốc tế", "🇻🇳 Cựu VĐV Đội tuyển"] },
+            { name: "HLV Nguyễn Ngọc Ánh", image: "./image/anh.jpg", quote: "Luôn nỗ lực làm những điều chưa làm", profile: ["🥋 Tứ đẳng huyền đai", "🏅 Trọng tài Quốc gia", "📋 Giám khảo"] },
+            { name: "HLV Hoàng Văn Hiếu", image: "./image/hieu.jpg", quote: "Niềm tin vững chắc, chiến thắng vinh quang", profile: ["🥋 Tứ đẳng huyền đai", "🥇 Kiện tướng Quốc gia", "🏆 Kiện tướng Quốc tế"] },
+            { name: "HLV Vũ Đăng Khoa", image: "https://images.unsplash.com/photo-1555597673-b21d5c935865?w=500&auto=format&fit=crop&q=80", quote: "Kỷ luật thép tạo nên vô địch.", profile: ["🥋 Tam đẳng huyền đai", "🥇 HCV giải trẻ ĐNÁ"] },
+            { name: "HLV Lê Thị Mai", image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500&auto=format&fit=crop&q=80", quote: "Chiến thắng bản thân là chiến thắng vĩ đại.", profile: ["🥋 Chuẩn ngũ đẳng", "📋 Trọng tài Quốc tế"] }
+        ];
+
+        // Mảng màu sắc tương ứng với các class CSS
+        const themeColors = ['clay-pink', 'clay-blue', 'clay-green', 'clay-yellow', 'clay-purple'];
+        
+        let activeCoachName = ""; 
+        let currentVotes = {}; 
+        let currentActiveRealIndex = 0;
+        let currentTop1 = null; 
+        
+        function updateDesktopProfile(realIndex) {
+            const coach = coachesData[realIndex];
+            if (!coach) return;
+            currentActiveRealIndex = realIndex; 
+            
+            const profileBox = document.getElementById('desktop-profile');
+            if(!profileBox) return;
+            
+            const currentHeight = profileBox.offsetHeight;
+            profileBox.style.height = currentHeight + 'px';
+            profileBox.style.overflow = 'hidden'; 
+            
+            profileBox.style.transition = 'height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease';
+            profileBox.style.opacity = "0"; 
+            
+            setTimeout(() => {
+                const imgEl = document.getElementById('desktop-profile-img');
+                if(imgEl) {
+                    imgEl.src = coach.image;
+                    imgEl.onerror = () => { imgEl.src = "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&auto=format&fit=crop&q=80" };
+                }
+                document.getElementById('desktop-profile-name').innerText = coach.name;
+                document.getElementById('desktop-profile-quote').innerText = '"' + coach.quote + '"';
+                
+                const profileContainer = document.getElementById('desktop-profile-details');
+                profileContainer.innerHTML = coach.profile.map(line => `<div class="mb-3 font-bold text-slate-600 flex items-start gap-2">✨ <span class="text-sm">${line}</span></div>`).join('');
+                
+                profileBox.style.height = 'auto'; 
+                const targetHeight = profileBox.offsetHeight; 
+                profileBox.style.height = currentHeight + 'px'; 
+                profileBox.offsetHeight; 
+                
+                profileBox.style.height = targetHeight + 'px';
+                profileBox.style.opacity = "1";
+                
+                setTimeout(() => {
+                    profileBox.style.height = 'auto';
+                    profileBox.style.overflow = 'visible';
+                }, 400); 
+                
+            }, 200);
+        }
+        
+        // Render Swiper Cards áp dụng Đa Màu Sắc
+        const sliderContainer = document.getElementById('slider-container');
+        coachesData.forEach((coach, index) => {
+            const idSafeName = coach.name.replace(/\s+/g, '-');
+            const themeClass = themeColors[index % themeColors.length]; // Xoay vòng màu sắc
+            
+            const slideHtml = `
+                <div class="swiper-slide py-8 !w-[280px] md:!w-[320px]">
+                    <div onclick="openModal(${index})" class="cursor-pointer clay-base ${themeClass} p-6 w-full h-full flex flex-col items-center justify-center hover:scale-[1.03] transition-transform duration-300 relative border-2 border-white/50">
+                        
+                        <span class="absolute top-4 right-4 bg-white/80 text-rose-500 text-xs font-black px-3 py-1.5 rounded-full shadow-sm flex items-center gap-1 backdrop-blur-sm">
+                            🔥 <span id="vote-count-${idSafeName}">0</span>
+                        </span>
+                        
+                        <div class="w-36 h-36 rounded-full overflow-hidden p-2 bg-white/50 shadow-inner mb-5 mt-4">
+                            <img src="${coach.image}" onerror="this.src='https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&auto=format&fit=crop&q=80'" alt="${coach.name}" class="w-full h-full object-cover rounded-full">
+                        </div>
+                        
+                        <h3 class="text-xl font-black text-slate-700 text-center leading-tight mb-3 drop-shadow-sm">${coach.name}</h3>
+                        <span class="text-xs font-black text-white uppercase tracking-widest bg-pink-400 px-4 py-1.5 rounded-full shadow-sm">HLV Yêu thích</span>
+                    </div>
+                </div>
+            `;
+            sliderContainer.innerHTML += slideHtml;
+        });
+        
+        var swiper = new Swiper(".mySwiper", {
+            effect: "coverflow",
+            coverflowEffect: { rotate: 0, stretch: 0, depth: 150, modifier: 1.5, slideShadows: false },
+            observer: true,
+            observeParents: true,
+            centeredSlides: true,
+            slidesPerView: "auto",
+            loop: true, 
+            loopedSlides: coachesData.length,
+            spaceBetween: 50,        
+            speed: 800, 
+            autoplay: { delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true },
+            pagination: { el: ".swiper-pagination", clickable: true },
+            on: {
+                init: function () { updateDesktopProfile(this.realIndex); },
+                slideChange: function () { updateDesktopProfile(this.realIndex); }
+            }
+        });
+        
+        async function loadVotes() {
+            if (!API_URL) return;
+            try {
+                const response = await fetch(API_URL, { method: "GET", redirect: "follow" });
+                const data = await response.json();
+                if (data.status === "success") {
+                    currentVotes = data.votes; 
+                    updateVoteUI(currentVotes);
+                }
+            } catch (error) {}
+        }
+        
+        function triggerCelebration(coachName) {
+            if (window.confetti) {
+                confetti({ particleCount: 200, spread: 100, origin: { y: 0.3 }, zIndex: 10000, colors: ['#60a5fa', '#f472b6', '#34d399', '#facc15'] });
+            }
+            const toast = document.createElement('div');
+            toast.className = "fixed top-10 left-1/2 -translate-x-1/2 z-[10000] bg-white text-violet-600 px-6 py-4 rounded-3xl clay-card-main font-black text-lg text-center animate-bounce transition-opacity duration-1000 border-2 border-violet-200";
+            toast.innerHTML = `🎉 Tuyệt vời! <br/> ${coachName} vừa vươn lên Top 1! 🎉`;
+            document.body.appendChild(toast);
+            setTimeout(() => { toast.style.opacity = '0'; setTimeout(() => toast.remove(), 1000); }, 4000);
+        }
+
+        function updateVoteUI(votes) {
+            coachesData.forEach(coach => {
+                const idSafeName = coach.name.replace(/\s+/g, '-');
+                const countEls = document.querySelectorAll(`[id="vote-count-${idSafeName}"]`);
+                countEls.forEach(el => el.innerText = votes[coach.name] || 0);
+            });
+
+            let sortedCoaches = [...coachesData].map(c => ({ name: c.name, votes: votes[c.name] || 0 })).sort((a, b) => b.votes - a.votes);
+
+            const newTop1 = sortedCoaches[0].name;
+            if (currentTop1 !== null && currentTop1 !== newTop1 && sortedCoaches[0].votes > 0) {
+                triggerCelebration(newTop1);
+            }
+            if (sortedCoaches[0].votes > 0) {
+                currentTop1 = newTop1;
+            }
+
+            const lbContainer = document.getElementById('leaderboard-list');
+            if (lbContainer) {
+                const rankStyles = [
+                    { text: "text-rose-500", badgeColor: "clay-pink text-rose-600" },
+                    { text: "text-blue-500", badgeColor: "clay-blue text-blue-600" },
+                    { text: "text-emerald-500", badgeColor: "clay-green text-emerald-600" }
+                ];
+                
+                lbContainer.innerHTML = sortedCoaches.slice(0, 3).map((coach, i) => {
+                    const style = rankStyles[i] || rankStyles[2];
+                    return `
+                    <div class="flex items-center justify-between p-4 rounded-2xl clay-base bg-white shadow-sm border border-slate-100 transition-all duration-300 hover:scale-[1.02] mb-3">
+                        <div class="flex items-center gap-4 font-bold text-slate-700">
+                            <span class="${style.badgeColor} w-10 h-10 flex items-center justify-center rounded-xl font-black text-lg">${i + 1}</span>
+                            ${coach.name}
+                        </div>
+                        <span class="${style.text} font-black text-lg bg-slate-50 px-3 py-1 rounded-lg">${coach.votes} 🔥</span>
+                    </div>
+                    `;
+                }).join('');
+            }
+        }
+        
+        function openModal(index) {
+            const coach = coachesData[index];
+            if(!coach) return;
+            activeCoachName = coach.name;
+            swiper.autoplay.stop(); 
+            
+            document.getElementById('modal-name').innerText = coach.name;
+            const imgEl = document.getElementById('modal-img');
+            imgEl.src = coach.image;
+            imgEl.onerror = () => { imgEl.src = "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&auto=format&fit=crop&q=80" };
+            document.getElementById('modal-quote').innerText = '"' + coach.quote + '"';
+            
+            document.getElementById('form-name').value = "";
+            document.getElementById('form-class').value = "";
+            document.getElementById('form-email').value = "";
+            document.getElementById('form-phone').value = "";
+            document.getElementById('form-memories').value = "";
+            document.getElementById('form-suggestions').value = "";
+            document.getElementById('vote-status').classList.add('hidden');
+            
+            document.getElementById('detail-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeModal() {
+            document.getElementById('detail-modal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+            swiper.autoplay.start(); 
+        }
+        
+        async function submitSurvey() {
+            const voterName = document.getElementById('form-name').value.trim();
+            const className = document.getElementById('form-class').value.trim();
+            const email = document.getElementById('form-email').value.trim();
+            const phone = document.getElementById('form-phone').value.trim();
+            const memories = document.getElementById('form-memories').value.trim();
+            const suggestions = document.getElementById('form-suggestions').value.trim();
+            const submitBtn = document.getElementById('submit-btn');
+            
+            if (!voterName || !className || !email || !phone) {
+                showStatus("❌ Vui lòng điền đủ Thông tin (Tên, Lớp, Email, SĐT) nhé!", "rose");
+                return;
+            }
+            
+            submitBtn.disabled = true;
+            submitBtn.innerText = "ĐANG GỬI... ⏳";
+            showStatus("Đang ghi nhận...", "blue");
+            
+            const q1 = document.querySelector('input[name="q1"]:checked').value;
+            const q2 = document.querySelector('input[name="q2"]:checked').value;
+            const q3 = document.querySelector('input[name="q3"]:checked').value;
+            const q4 = document.querySelector('input[name="q4"]:checked').value;
+            const q5 = document.querySelector('input[name="q5"]:checked').value;
+            
+            try {
+                const fetchUrl = `${API_URL}?coach=${encodeURIComponent(activeCoachName)}&voterName=${encodeURIComponent(voterName)}&voterEmail=${encodeURIComponent(email)}&voterPhone=${encodeURIComponent(phone)}&className=${encodeURIComponent(className)}&q1=${q1}&q2=${q2}&q3=${q3}&q4=${q4}&q5=${q5}&memories=${encodeURIComponent(memories)}&suggestions=${encodeURIComponent(suggestions)}`;
+                const response = await fetch(fetchUrl);
+                const data = await response.json();
+                
+                if (data.status === "success") {
+                    currentVotes[activeCoachName] = (currentVotes[activeCoachName] || 0) + 1;
+                    updateVoteUI(currentVotes); 
+                    showStatus("🎉 Bình chọn thành công!", "emerald");
+                    setTimeout(() => closeModal(), 1500);
+                } else if (data.status === "duplicate") {
+                    showStatus("⚠️ Mỗi phụ huynh/bé chỉ được bình chọn 1 lần cho HLV này ạ!", "amber");
+                } else throw new Error();
+            } catch (error) {
+                showStatus("❌ Có lỗi kết nối. Vui lòng thử lại sau!", "rose");
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerText = "GỬI ĐÁNH GIÁ 🚀";
+            }
+        }
+        
+        function showStatus(text, type) {
+            const statusEl = document.getElementById('vote-status');
+            statusEl.innerText = text;
+            statusEl.className = `text-sm font-black text-center mt-6 text-${type}-500 bg-white py-2 rounded-xl border border-${type}-100`;
+            statusEl.classList.remove('hidden');
+        }
+        
+        window.addEventListener('DOMContentLoaded', () => {
+            loadVotes(); 
+            const generalQrEl = document.getElementById('general-qr');
+            if (generalQrEl) generalQrEl.src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(window.location.origin + window.location.pathname)}&color=047857&bgcolor=d1fae5`;
+        });
+    </script>
+</body>
+</html>
