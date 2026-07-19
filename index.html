@@ -126,18 +126,19 @@
         <div class="absolute bottom-[20%] right-[5%] w-72 h-72 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-40 animate-blob"></div>
     </div>
     
-    <!-- KHU VỰC MASCOT NỔI BẬT GÓC DƯỚI (LUÔN HIỂN THỊ TRÊN CÙNG) -->
-    <div class="fixed inset-0 pointer-events-none z-[100] overflow-hidden">
+<!-- KHU VỰC MASCOT NỔI BẬT GÓC DƯỚI (GIỮ KHUNG CLAY, THU NHỎ TRÊN MOBILE) -->
+    <div class="fixed inset-0 pointer-events-none z-[90] overflow-hidden">
         
         <!-- Mascot 1: Góc dưới cùng bên trái (Thủ thế) -->
-        <div class="absolute bottom-4 left-4 md:bottom-10 md:left-10 w-24 h-24 md:w-36 md:h-36 clay-base clay-green p-2 animate-float border-2 border-white/50 drop-shadow-2xl" style="animation-delay: 0.2s;">
-            <img src=".//image/kids1.jpg" alt="Block Pose" class="w-full h-full object-cover rounded-xl mix-blend-multiply" onerror="this.src='https://placehold.co/200/4ade80/166534?text=Đỡ'">
-            <div class="absolute -top-3 -right-2 bg-blue-500 text-white text-[10px] md:text-sm font-black px-3 py-1 rounded-full shadow-lg rotate-12 border-2 border-white">Đỡ nè! 🛡️</div>
+        <div class="absolute bottom-2 left-2 md:bottom-10 md:left-10 w-16 h-16 md:w-36 md:h-36 clay-base clay-green p-1 md:p-2 animate-float border-2 border-white/50 drop-shadow-2xl" style="animation-delay: 0.2s;">
+            <img src="./image/kids1.jpg" alt="Block Pose" class="w-full h-full object-cover rounded-xl md:rounded-[1.2rem] mix-blend-multiply" onerror="this.src='https://placehold.co/200/4ade80/166534?text=Đỡ'">
+            <div class="absolute -top-3 -right-2 md:-top-3 md:-right-2 bg-blue-500 text-white text-[8px] md:text-sm font-black px-2 md:px-3 py-0.5 md:py-1 rounded-full shadow-lg rotate-12 border border-white">Đỡ nè! 🛡️</div>
         </div>
-        <!-- Mascot 2: Góc dưới cùng bên phải (Ảnh đấm vỡ gỗ gốc của bạn) -->
-        <div class="absolute bottom-4 right-4 md:bottom-10 md:right-10 w-28 h-28 md:w-40 md:h-40 clay-base clay-yellow p-3 animate-float border-4 border-white/60 drop-shadow-2xl" style="animation-delay: 1.5s;">
-            <img src="./image/kids2.jpg" alt="Break Board" class="w-full h-full object-cover rounded-[1.2rem] mix-blend-multiply">
-            <div class="absolute -top-4 -left-4 bg-red-500 text-white text-[10px] md:text-sm font-black px-3 py-1 rounded-full shadow-lg -rotate-12 border-2 border-white">Yaaa! 💥</div>
+        
+        <!-- Mascot 2: Góc dưới cùng bên phải (Ảnh đấm vỡ gỗ) -->
+        <div class="absolute bottom-2 right-2 md:bottom-10 md:right-10 w-20 h-20 md:w-40 md:h-40 clay-base clay-yellow p-1.5 md:p-3 animate-float border-2 md:border-4 border-white/60 drop-shadow-2xl" style="animation-delay: 1.5s;">
+            <img src="./image/kids2.jpg" alt="Break Board" class="w-full h-full object-cover rounded-xl md:rounded-[1.2rem] mix-blend-multiply">
+            <div class="absolute -top-3 -left-3 md:-top-4 md:-left-4 bg-red-500 text-white text-[8px] md:text-sm font-black px-2 md:px-3 py-0.5 md:py-1 rounded-full shadow-lg -rotate-12 border border-white">Yaaa! 💥</div>
         </div>
     </div>
     
@@ -183,13 +184,14 @@
                     <div class="swiper-pagination !-bottom-8"></div>
                 </div>
             </main>
-           <!-- MÃ QR TRÊN PC -->
-<div class="hidden md:flex flex-col items-center justify-center mt-16 mb-8 w-full">
-    <div class="clay-base clay-blue p-6 flex flex-col items-center border-4 border-white">
-        <img id="general-qr" src="" alt="QR Code" class="w-40 h-40 object-contain rounded-2xl shadow-sm mix-blend-multiply">
-        <span class="mt-4 text-sm font-black text-blue-800 uppercase tracking-wider text-center">Quét để bình chọn<br>trên điện thoại</span>
-    </div>
-</div>
+            <!-- MÃ QR TRÊN PC -->
+            <div class="hidden md:flex flex-col items-center justify-center mt-16 mb-8 w-full">
+                <div class="clay-base clay-green p-6 flex flex-col items-center border-4 border-white">
+                    <img id="general-qr" src="" alt="QR Code" class="w-40 h-40 object-contain rounded-2xl shadow-sm mix-blend-multiply">
+                    <span class="mt-4 text-sm font-black text-green-800 uppercase tracking-wider text-center">Quét để bình chọn<br>trên điện thoại</span>
+                </div>
+            </div>
+        </div> 
         
         <!-- CỘT PHẢI PROFILE (STICKY) -->
         <div id="desktop-profile" class="flex xl:sticky xl:top-8 clay-card-main p-8 flex-col items-center w-full xl:w-[35%] max-w-[420px] mb-6 xl:mb-0 relative border-4 border-white">
@@ -535,11 +537,10 @@
         }
         
         window.addEventListener('DOMContentLoaded', () => {
-    loadVotes(); 
-    const generalQrEl = document.getElementById('general-qr');
-    // Đã đổi: color=1e40af (Xanh dương đậm) và bgcolor=ffffff (Trắng)
-    if (generalQrEl) generalQrEl.src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(window.location.origin + window.location.pathname)}&color=1e40af&bgcolor=ffffff`;
-});
+            loadVotes(); 
+            const generalQrEl = document.getElementById('general-qr');
+            if (generalQrEl) generalQrEl.src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(window.location.origin + window.location.pathname)}&color=166534&bgcolor=4ade80`;
+        });
     </script>
 </body>
 </html>
